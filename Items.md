@@ -1,0 +1,1 @@
+In every room you'll go, you'll find an item. Items are really useful and they'll help you escape the house. 
