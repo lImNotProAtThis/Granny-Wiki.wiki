@@ -1,0 +1,3 @@
+Granny is a survival horror video game developed and published by Dennis Vukanovic, under the name DVloper, as a spin-off to the earlier Slendrina series. The game features an unnamed protagonist trapped in a house, needing to solve puzzles while avoiding the titular "Granny" to get out of the house in a time period of only five to six days.
+
+The game was launched on November 24, 2017 (Android) on December 11, 2017 (iOS) and on November 20, 2018 (Steam)
